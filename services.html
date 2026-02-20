@@ -1,0 +1,615 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>שירותי הדרכה וטיפול רגשי מותאמים — סיון שריג</title>
+  <meta name="description" content="קורסי הדרכת הורים אונליין, טיפול רגשי פרטני וסדנאות מקצועיות. פתרונות יעילים להתמודדות עם קשיים התנהגותיים ורגשיים אצל ילדים. גלו את השירות המתאים לכם.">
+  <meta name="keywords" content="קורס הדרכת הורים אונליין, טיפול רגשי לילדים בישראל, סדנאות הורים, ייעוץ התפתחותי לילדים, שירותי הדרכת הורים">
+  <meta name="robots" content="index, follow">
+  
+  <meta property="og:title" content="שירותי הדרכה וטיפול רגשי מותאמים — סיון שריג">
+  <meta property="og:description" content="קורסי הדרכת הורים אונליין, טיפול רגשי פרטני וסדנאות מקצועיות. פתרונות יעילים להתמודדות עם קשיים התנהגותיים ורגשיים אצל ילדים. גלו את השירות המתאים לכם.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="שירותי הדרכה וטיפול רגשי מותאמים — סיון שריג">
+  <meta name="twitter:description" content="קורסי הדרכת הורים אונליין, טיפול רגשי פרטני וסדנאות מקצועיות. פתרונות יעילים להתמודדות עם קשיים התנהגותיים ורגשיים אצל ילדים. גלו את השירות המתאים לכם.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '31d67d8e-18ef-4003-bbe9-a82cb7b606f5',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+
+    <style id="zappy-dropdown-submenu-styles">
+      /* ========== DESKTOP DROPDOWN SUBMENU STYLES ========== */
+      /* Base styles for dropdown submenus - parent must be positioned */
+      .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { position: relative; }
+      /* Submenu base - hidden by default */
+      .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { display: block !important; position: absolute !important; top: 100%; left: 0; min-width: 220px; background: white; border-radius: 8px; box-shadow: 0 8px 25px rgba(0,0,0,0.15); padding: 8px 0; opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.3s ease; z-index: 1000; list-style: none; pointer-events: none; }
+      /* CRITICAL: Desktop hover styles to show dropdown */
+      .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Submenu item styling */
+      .sub-menu li { list-style: none; margin: 0; padding: 0; }
+      .sub-menu a { display: block !important; padding: 10px 16px !important; color: #333 !important; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color 0.2s; }
+      .sub-menu a:hover { background-color: #f5f5f5; }
+      /* RTL (Hebrew/Arabic) dropdown positioning */
+      [dir="rtl"] .nav-menu .sub-menu, [dir="rtl"] nav .sub-menu, [dir="rtl"] .navbar .sub-menu, html[lang="he"] .nav-menu .sub-menu, html[lang="he"] nav .sub-menu, html[lang="he"] .navbar .sub-menu, html[lang="ar"] .nav-menu .sub-menu, html[lang="ar"] nav .sub-menu, html[lang="ar"] .navbar .sub-menu { left: auto !important; right: 0 !important; }
+      /* Hide empty dropdown menus */
+      .sub-menu:empty, .sub-menu:not(:has(li:not(.zappy-hidden-menu-item))), .sub-menu:not(:has(li)) { display: none !important; opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+      /* Desktop: show submenu on Menu Group hover */
+      li:has(.menu-group-title):hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Menu Group title styling */
+      .nav-menu > li > .menu-group-title, #navMenu > li > .menu-group-title { display: inline-block; padding: 0.5rem 1rem; cursor: default; user-select: none; }
+      
+      /* ========== MOBILE SUBMENU STYLES ========== */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { position: static !important; transform: none !important; box-shadow: none !important; background: transparent !important; max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; padding: 0 !important; border-radius: 0 !important; }
+        .sub-menu.mobile-expanded { max-height: 500px !important; opacity: 1 !important; visibility: visible !important; padding: 8px 0 8px 16px !important; }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded { padding: 8px 16px 8px 0 !important; }
+        /* Disable hover behavior on mobile */
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 0; visibility: hidden; pointer-events: none; }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded { opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { display: flex !important; flex-wrap: wrap !important; align-items: center !important; }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a { flex: 1 !important; }
+        .nav-menu li:has(.sub-menu) > a [class*="chevron"], .nav-menu li:has(.sub-menu) > a [class*="arrow"], .nav-menu li:has(.sub-menu) > a .fa-chevron-down, .nav-menu li:has(.sub-menu) > a .fa-angle-down, nav li:has(.sub-menu) > a [class*="chevron"], nav li:has(.sub-menu) > a [class*="arrow"], #navMenu li:has(.sub-menu) > a [class*="chevron"], #navMenu li:has(.sub-menu) > a [class*="arrow"] { display: none !important; visibility: hidden !important; }
+        .mobile-submenu-toggle { display: flex !important; align-items: center !important; justify-content: center !important; width: 44px !important; height: 44px !important; background: transparent !important; border: none !important; cursor: pointer !important; }
+        .mobile-submenu-toggle::after { content: '' !important; width: 0 !important; height: 0 !important; border-left: 6px solid transparent !important; border-right: 6px solid transparent !important; border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important; }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu { flex-basis: 100% !important; width: 100% !important; }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; }
+        .nav-menu li:has(.sub-menu) > .menu-group-title, nav li:has(.sub-menu) > .menu-group-title, .navbar li:has(.sub-menu) > .menu-group-title, #navMenu li:has(.sub-menu) > .menu-group-title { flex: 1 !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+</head>
+<body>
+  <nav class="navbar" dir="rtl">
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display:none;">
+      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  
+  <button class="phone-header-btn" aria-label="Call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+    </svg>
+  </button>
+  
+  <div class="nav-container">
+    <div class="nav-brand">
+      <a href="/" class="logo-link">
+        <img src="/assets/business-logo.webp" alt="סיון שריג" class="logo" />
+      </a>
+    </div>
+    
+    <ul class="nav-menu" id="navMenu"><li><a href="/services">שירותים</a></li><li><a href="/resources">משאבים</a></li></ul>
+    
+    <div class="nav-cta-container">
+      <a href="/contact" class="nav-cta-btn">צור קשר</a>
+    </div>
+  </div>
+</nav>
+  
+  <main>
+    <section class="services-intro-section" data-layout-spec="שירותים-intro">
+  <div class="services-intro-container">
+    <div class="services-intro-content">
+      <h1 class="services-intro-title">שירותים שמעניקים בהירות וצמיחה</h1>
+      <p class="services-intro-description">אני מציעה תוכניות טיפול מותאמות אישית להורים ולילדים, תוך שיתוף פעולה הדוק עם המשפחה כולה. כל תהליך טיפולי בנוי על הבנה עמוקה של הצרכים הייחודיים של הילד והמשפחה, עם דגש על כלים מעשיים שניתן ליישם בחיי היומיום.</p>
+      
+      <div class="services-intro-reassurance-grid">
+        <div class="services-intro-reassurance-item">
+          <p class="services-intro-reassurance-text">מטרות ברורות ומדידות לכל שלב בתהליך</p>
+        </div>
+        <div class="services-intro-reassurance-item">
+          <p class="services-intro-reassurance-text">שיתוף פעולה מלא עם ההורים והמשפחה</p>
+        </div>
+        <div class="services-intro-reassurance-item">
+          <p class="services-intro-reassurance-text">כלים מעשיים ליישום מיידי בחיי היומיום</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="services-intro-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <line x1="0" y1="1" x2="960" y2="1" stroke="var(--border-light)" stroke-width="1"></line>
+      <line x1="960" y1="1" x2="972" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="978" y1="1" x2="990" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="996" y1="1" x2="1008" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1014" y1="1" x2="1026" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1032" y1="1" x2="1044" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1050" y1="1" x2="1062" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1068" y1="1" x2="1080" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1086" y1="1" x2="1098" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1104" y1="1" x2="1116" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1122" y1="1" x2="1134" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1140" y1="1" x2="1152" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1158" y1="1" x2="1170" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1176" y1="1" x2="1188" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+      <line x1="1194" y1="1" x2="1200" y2="1" stroke="var(--border-light)" stroke-width="1" stroke-dasharray="3 6"></line>
+    </svg>
+  </div>
+</section>
+
+<section class="services-service-overview-section" data-layout-spec="שירותים-service-overview">
+  <div class="services-overview-container">
+    <div class="services-overview-header">
+      <h2>השירותים שלנו</h2>
+      <p class="services-overview-intro">מגוון פתרונות טיפוליים מותאמים אישית לכל משפחה וילד, עם דגש על צמיחה רגשית והתפתחותית בריאה</p>
+    </div>
+    
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 4C20.7 4 18 6.7 18 10C18 13.3 20.7 16 24 16C27.3 16 30 13.3 30 10C30 6.7 27.3 4 24 4Z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M24 20C16.3 20 10 26.3 10 34V40C10 41.1 10.9 42 12 42H36C37.1 42 38 41.1 38 40V34C38 26.3 31.7 20 24 20Z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M18 28L22 32L30 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>תמיכה רגשית לילדים</h3>
+        <p>מיועד לילדים המתמודדים עם חרדות, קשיים חברתיים או רגשות מורכבים. התהליך מסייע לפתח כלים לוויסות רגשי ובניית ביטחון עצמי.</p>
+        <p class="service-format">בדרך כלל מתוכנן כסדרת מפגשים קצרה עם יעדים ברורים</p>
+      </article>
+      
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 8L28 16L37 17.5L30.5 24L32 33L24 28.5L16 33L17.5 24L11 17.5L20 16L24 8Z" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="24" cy="24" r="18" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle>
+            <path d="M24 38V42M24 6V10M38 24H42M6 24H10" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>תמיכה התפתחותית</h3>
+        <p>מיועד לילדים עם עיכובים או קשיים בתחומים התפתחותיים שונים. מסייע בפיתוח מיומנויות תקשורת, מוטוריות ויכולות למידה.</p>
+        <p class="service-format">תכנית אישית המותאמת לקצב ההתפתחות של הילד</p>
+      </article>
+      
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 12C16 8.7 18.7 6 22 6C25.3 6 28 8.7 28 12C28 15.3 25.3 18 22 18C18.7 18 16 15.3 16 12Z" stroke="currentColor" fill="none" stroke-width="2"></path>
+            <path d="M32 14C32 11.8 33.8 10 36 10C38.2 10 40 11.8 40 14C40 16.2 38.2 18 36 18C33.8 18 32 16.2 32 14Z" stroke="currentColor" fill="none" stroke-width="2"></path>
+            <path d="M22 22C15.4 22 10 27.4 10 34V40H34V34C34 27.4 28.6 22 22 22Z" stroke="currentColor" fill="none" stroke-width="2"></path>
+            <path d="M34 34V40H42V30C42 26.7 39.3 24 36 24C35 24 34.1 24.3 33.3 24.7" stroke="currentColor" fill="none" stroke-width="2"></path>
+          </svg>
+        </div>
+        <h3>הדרכת הורים</h3>
+        <p>מיועד להורים המבקשים כלים מעשיים להתמודדות עם אתגרים חינוכיים ורגשיים. מעניק הבנה מעמיקה של צרכי הילד ודרכי תגובה מיטביות.</p>
+        <p class="service-format">מפגשים ממוקדים עם דגש על יישום מעשי בחיי היום-יום</p>
+      </article>
+      
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="14" r="6" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <circle cx="30" cy="14" r="6" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <circle cx="24" cy="32" r="4" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <path d="M18 24C13 24 9 28 9 33V40H15" stroke="currentColor" fill="none" stroke-width="2"></path>
+            <path d="M30 24C35 24 39 28 39 33V40H33" stroke="currentColor" fill="none" stroke-width="2"></path>
+            <path d="M24 38V42" stroke="currentColor" fill="none" stroke-width="2"></path>
+          </svg>
+        </div>
+        <h3>מפגשי משפחה</h3>
+        <p>מיועד למשפחות המבקשות לשפר תקשורת ולחזק קשרים. מסייע בהבנת דינמיקות משפחתיות ובניית סביבה תומכת ובריאה לכל בני המשפחה.</p>
+        <p class="service-format">מפגשים משותפים המאפשרים דיאלוג פתוח ובונה</p>
+      </article>
+      
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="10" width="32" height="28" rx="2" stroke="currentColor" fill="none" stroke-width="2"></rect>
+            <path d="M8 18H40M16 10V6M32 10V6" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="16" cy="26" r="1.5" fill="currentColor"></circle>
+            <circle cx="24" cy="26" r="1.5" fill="currentColor"></circle>
+            <circle cx="32" cy="26" r="1.5" fill="currentColor"></circle>
+            <circle cx="16" cy="32" r="1.5" fill="currentColor"></circle>
+            <circle cx="24" cy="32" r="1.5" fill="currentColor"></circle>
+            <path d="M20 42L24 38L28 42" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>ייעוץ מקצועי</h3>
+        <p>מיועד לאנשי מקצוע בתחום החינוך והטיפול המבקשים הכוונה וליווי מקצועי. מעניק כלים מעשיים ופרספקטיבות חדשות לטיפול במקרים מורכבים.</p>
+        <p class="service-format">מפגשי סופרוויזה או ייעוץ בהתאמה אישית</p>
+      </article>
+      
+      <article class="service-card">
+        <div class="service-icon" data-element-type="icon" data-icon-type="svg">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="6" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <circle cx="32" cy="16" r="6" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <circle cx="24" cy="32" r="6" stroke="currentColor" fill="none" stroke-width="2"></circle>
+            <path d="M20 20L20 28M28 20L28 28M16 26L20 28M32 26L28 28" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M10 40H38" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M14 40V44M24 40V44M34 40V44" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <h3>סדנאות ולמידה קבוצתית</h3>
+        <p>מיועד להורים ואנשי מקצוע המעוניינים ללמוד בקבוצה ולחלוק ניסיון. מעניק ידע מקצועי, כלים מעשיים ותמיכה קהילתית בסביבה בטוחה ומעצימה.</p>
+        <p class="service-format">מפגשים קבוצתיים מובנים עם חומרי למידה ותרגול</p>
+      </article>
+    </div>
+  </div>
+  
+  <div class="services-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,30 Q100,25 200,32 T400,28 Q500,33 600,27 T800,32 Q900,28 1000,33 T1200,30 L1200,60 Z" fill="#F3F4F6"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="services-modalities-section" data-layout-spec="שירותים-modalities">
+  <div class="services-modalities-container">
+    <div class="services-modalities-content-wrapper">
+      <div class="services-modalities-image-column">
+        <div class="services-modalities-image-wrapper">
+          <img data-placeholder="services-modalities-image-1" data-context="Warm, bright photo of gentle hands holding simple therapeutic tools like soft sensory toys or colorful blocks on a clean white surface, natural lighting, professional emotional development therapy setting for children, calm and inviting atmosphere" width="600" height="700" src="/assets/site-services-modalities-image-1.webp" alt="כלי טיפול רגשי והתפתחותי לילדים">
+        </div>
+      </div>
+      
+      <div class="services-modalities-text-column">
+        <h2 class="services-modalities-title">איך אנחנו עובדים</h2>
+        <p class="services-modalities-intro">הגישה הטיפולית שלנו משלבת שלושה עקרונות מרכזיים שמבטיחים תהליך טיפולי משמעותי ובטוח עבור הילד והמשפחה. כל מפגש בנוי על בסיס של אמון, כלים מעשיים ושיתוף פעולה הדוק עם ההורים.</p>
+        
+        <div class="services-modalities-pillars">
+          <div class="services-modalities-pillar">
+            <h3 class="services-modalities-pillar-title">יחסים ובטחון</h3>
+            <p class="services-modalities-pillar-text">בסיס הטיפול שלנו הוא יצירת מרחב בטוח ומכיל שבו הילד מרגיש חופשי להתנסות, לבטא רגשות ולהתפתח בקצב שלו. אנחנו בונים קשר טיפולי חם ואמפתי שמאפשר לילד לפתח ביטחון עצמי ויכולת לסמוך על מבוגרים.</p>
+          </div>
+          
+          <div class="services-modalities-pillar">
+            <h3 class="services-modalities-pillar-title">כלים וויסות</h3>
+            <p class="services-modalities-pillar-text">אנחנו מלמדים את הילד כלים מעשיים לזיהוי וויסות רגשות, התמודדות עם מצבי לחץ ופיתוח מיומנויות חברתיות. הכלים מותאמים אישית לגיל ולצרכים של כל ילד, ונבנים בהדרגה דרך משחק, תרגול וחיזוקים חיוביים.</p>
+          </div>
+          
+          <div class="services-modalities-pillar">
+            <h3 class="services-modalities-pillar-title">שותפות עם ההורים</h3>
+            <p class="services-modalities-pillar-text">ההורים הם שותפים מלאים בתהליך הטיפולי. אנחנו מקיימים שיחות הדרכה שוטפות, משתפים בתובנות מהמפגשים ומעבירים כלים שההורים יכולים ליישם בבית. ההתקדמות של הילד תלויה בשיתוף פעולה זה, ואנחנו כאן לתמוך ולהדריך לאורך כל הדרך.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="services-modalities-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,0 L1200,30 L1200,60 Z" fill="var(--bg-light)"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="services-faq-section" data-layout-spec="שירותים-faq">
+  <div class="services-faq-container">
+    <div class="services-faq-intro">
+      <h2>שאלות נפוצות</h2>
+      <p>כאן תמצאו תשובות לשאלות שהורים ואנשי מקצוע שואלים לעיתים קרובות לגבי תהליך הטיפול, משך הזמן, שיתוף הפעולה עם גורמים נוספים ועוד. אם יש לכם שאלה נוספת, אתם מוזמנים ליצור קשר.</p>
+    </div>
+
+    <div class="services-faq-list">
+      <div class="services-faq-item">
+        <h3>איך מתחילים את התהליך?</h3>
+        <p>התהליך מתחיל בשיחת היכרות ראשונית, בה אנו נפגשים עם ההורים והילד כדי להבין את הצרכים, האתגרים והמטרות. בשיחה זו נבנה תמונה מקיפה של המצב הרגשי וההתפתחותי של הילד, ונגדיר יחד את מסגרת הטיפול המתאימה ביותר.</p>
+      </div>
+
+      <div class="services-faq-item">
+        <h3>כמה זמן נמשך התהליך הטיפולי?</h3>
+        <p>משך התהליך משתנה בהתאם לצרכים האישיים של כל ילד ומשפחה. ישנם תהליכים קצרים יחסית של מספר חודשים, ויש תהליכים ארוכי טווח שנמשכים שנה ויותר. לאורך הדרך אנו עורכים הערכות תקופתיות ומתאימים את התכנית בהתאם להתקדמות.</p>
+      </div>
+
+      <div class="services-faq-item">
+        <h3>האם ההורים משתתפים במפגשים?</h3>
+        <p>כן, מעורבות ההורים היא חלק מרכזי בתהליך. בנוסף למפגשים האישיים עם הילד, אנו קובעים מפגשי הדרכה והתייעצות עם ההורים, שם אנו חולקים תובנות, כלים מעשיים ומסייעים בהטמעת השינויים בחיי היומיום של המשפחה.</p>
+      </div>
+
+      <div class="services-faq-item">
+        <h3>כיצד נקבעות המטרות הטיפוליות?</h3>
+        <p>המטרות נקבעות בשיתוף פעולה מלא עם ההורים והילד, תוך התחשבות ביכולות, בצרכים ובשאיפות של הילד. אנו מגדירים מטרות ברורות, מדידות וריאליות, ועוקבים אחר ההתקדמות לאורך זמן. המטרות מתעדכנות בהתאם להתפתחות והשינויים שחלים בתהליך.</p>
+      </div>
+
+      <div class="services-faq-item">
+        <h3>האם את משתפת פעולה עם בתי ספר וגורמים טיפוליים נוספים?</h3>
+        <p>בהחלט. שיתוף פעולה עם בית הספר, צוות החינוך וגורמים מקצועיים נוספים (כמו קלינאי תקשורת, מרפאים בעיסוק ופסיכולוגים) הוא חלק חשוב מהתהליך. שיתוף פעולה זה מאפשר מעטפת תמיכה רחבה ועקבית לילד ומבטיח שהתהליך הטיפולי משתלב בצורה הרמונית בכל תחומי החיים.</p>
+      </div>
+
+      <div class="services-faq-item">
+        <h3>כיצד מודדים את ההתקדמות בתהליך?</h3>
+        <p>אנו משתמשים בכלי הערכה מגוונים – תצפיות, שיחות עם ההורים והילד, ומעקב אחר השגת המטרות שהוגדרו. בנוסף, אנו עורכים מפגשי סיכום תקופתיים בהם אנו בוחנים את ההתקדמות, מזהים הצלחות ומתאימים את התכנית הטיפולית בהתאם לצרכים המשתנים.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="services-faq-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,0 Q300,0 600,0 T1200,0 L1200,60 Q900,48 600,60 T0,60 Z" fill="var(--bg-dark)"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="services-cta-section" data-layout-spec="שירותים-cta">
+  <div class="services-cta-container">
+    <h2 class="services-cta-title">מוכנים לצעד הבא בבהירות?</h2>
+    <p class="services-cta-text">אנחנו מזמינים אתכם לשיחת היכרות קצרה וממוקדת. בשיחה נבין יחד את הצרכים שלכם ונבהיר את הדרך הטובה ביותר להתקדם. כל שיחה מתנהלת בסודיות מלאה ובאווירה תומכת ומכילה.</p>
+    <a href="/contact" class="services-cta-button">צרו קשר</a>
+  </div>
+</section>
+  </main>
+  
+  <footer class="site-footer"><div class="footer-container"><div class="footer-content"><div class="footer-section footer-about"><img src="/assets/business-logo.webp" alt="סיון שריג" class="logo" /><p class="footer-description">טיפול רגשי והתפתחותי מקצועי ואישי, המותאם לצרכים הייחודיים של כל לקוח. מלווה אותך בדרך לצמיחה ושינוי.</p></div><div class="footer-section footer-links"><h3>קישורים מהירים</h3><ul><li><a href="/services">שירותים</a></li><li><a href="/resources">משאבים</a></li><li><a href="/contact">צור קשר</a></li></ul></div><div class="footer-section footer-contact"><h3>יצירת קשר</h3><ul class="contact-list"><li><i class="fas fa-envelope"></i><a href="mailto:[business_email]">[business_email]</a></li><li><i class="fas fa-phone"></i><a href="tel:[business_phone]">[business_phone]</a></li><li><a href="/"><i class="fas fa-map-marker-alt"></i><span>[business_address]</span></a></li></ul></div><div class="footer-section footer-social"><h3>עקבו אחרי</h3><div class="social-links"><a href="[facebook_handle]" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a><a href="[instagram_handle]" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a><a href="[whatsapp_handle]" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a></div></div></div><div class="footer-bottom"><div class="footer-legal"><a href="/privacy">Privacy Policy</a><span class="separator">|</span><a href="/terms">Terms &amp; Conditions</a><span class="separator">|</span><a href="/accessibility">Accessibility</a></div><div class="footer-copyright"><p>© 2026 סיון שריג. All rights reserved.</p></div><div class="footer-attribution"><a href="https://zappy5.com" target="_blank" class="zappy-attribution">Generated by Zappy</a></div></div></div></footer>
+  
+  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <script src="/script.js"></script>
+
+    <div data-integration="accessibility:toolbar"></div>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+      // Re-initialize when mobile menu becomes visible (MutationObserver)
+      var observer = new MutationObserver(function(mutations) {
+        mutations.forEach(function(mutation) {
+          if (mutation.type === 'attributes') {
+            var target = mutation.target;
+            if (target.classList && (target.classList.contains('active') || target.classList.contains('open'))) {
+              setTimeout(initMobileSubmenuToggles, 100);
+            }
+          }
+        });
+      });
+      setTimeout(function() {
+        document.querySelectorAll('.mobile-menu, .nav-menu, #navMenu, nav').forEach(function(menu) {
+          observer.observe(menu, { attributes: true, attributeFilter: ['class', 'style'] });
+        });
+      }, 500);
+    })();
+    </script>
+</body></html>

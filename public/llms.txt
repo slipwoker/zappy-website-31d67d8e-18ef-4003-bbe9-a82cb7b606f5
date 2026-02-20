@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+מומחית בטיפול רגשי והתפתחותי לילדים. הדרכת הורים מותאמת אישית לילדים עם קשיים רגשיים. פתרונות מעשיים שמביאים לשינוי אמיתי במשפחה שלכם.
+
+### שירותים
+https://example.com/services
+קורסי הדרכת הורים אונליין, טיפול רגשי פרטני וסדנאות מקצועיות. פתרונות יעילים להתמודדות עם קשיים התנהגותיים ורגשיים אצל ילדים. גלו את השירות המתאים לכם.
+
+### משאבים
+https://example.com/resources
+מדריכים מקצועיים, מאמרים וכלים פרקטיים להורים. למדו טכניקות מוכחות להתמודדות עם קשיים רגשיים והתנהגותיים. משאבים חינמיים שישנו את חייכם כהורים.
+
+### צור קשר
+https://example.com/contact
+מוכנים לשינוי אמיתי? צרו קשר לייעוץ ראשוני ללא התחייבות. קבלו תשובות מקצועיות לשאלות שלכם על הדרכת הורים וטיפול רגשי. השינוי מתחיל כאן ועכשיו.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
